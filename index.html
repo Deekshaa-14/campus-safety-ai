@@ -1,0 +1,303 @@
+<<!DOCTYPE html>
+    <html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Agentic AI for Campus Safety Monitoring</title>
+
+        <!-- Google Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link
+            href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Roboto:wght@300;400;500&display=swap"
+            rel="stylesheet">
+
+        <!-- Font Awesome Icons -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+
+        <!-- Navigation -->
+        <nav class="navbar">
+            <div class="logo">
+                <i class="fa-solid fa-shield-halved"></i> GuardAI
+            </div>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#dashboard">Dashboard</a></li>
+                <li><a href="#how-it-works">How It Works</a></li>
+                <li><a href="#tech-stack">Tech Stack</a></li>
+            </ul>
+            <button id="nav-btn" class="btn btn-outline" onclick="triggerAlert()">SOS Alert</button>
+        </nav>
+
+        <!-- Hero Section -->
+        <section id="hero" class="hero">
+            <div class="hero-content">
+                <h1 class="glitch" data-text="Agentic AI for Campus Safety Monitoring">
+                    Agentic AI for Campus Safety Monitoring
+                </h1>
+                <p class="subtitle">Autonomous AI Agents for Real-Time Campus Protection.</p>
+
+                <div class="hero-buttons">
+                    <a href="#dashboard" class="btn btn-primary glow-btn">Get Started</a>
+                    <a href="#how-it-works" class="btn btn-secondary">Learn More</a>
+                </div>
+            </div>
+            <div class="hero-overlay"></div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section dark">
+            <div class="container">
+                <h2 class="section-title">What is Agentic AI?</h2>
+
+                <div class="about-grid">
+                    <div class="about-card">
+                        <i class="fa-solid fa-brain fa-3x gradient-icon"></i>
+                        <h3>Autonomous Decision Making</h3>
+                        <p>Agentic AI goes beyond passive monitoring. It acts as an autonomous agent capable
+                            of analyzing complex scenes, understanding context, and taking predefined actions
+                            without human intervention.</p>
+                    </div>
+
+                    <div class="about-card">
+                        <i class="fa-solid fa-microchip fa-3x gradient-icon"></i>
+                        <h3>Real-Time Processing</h3>
+                        <p>Continuous monitoring of campus activities ensures immediate threat detection.
+                            Once an anomaly is observed, AI agents automatically deploy safety protocols.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section id="features" class="section bg-darker">
+            <div class="container">
+                <h2 class="section-title">Key Features</h2>
+
+                <div class="features-grid">
+
+                    <div class="feature-card">
+                        <div class="icon-circle"><i class="fa-solid fa-video"></i></div>
+                        <h4>Real-Time Surveillance</h4>
+                        <p>24/7 autonomous monitoring of camera networks.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="icon-circle"><i class="fa-solid fa-person-running"></i></div>
+                        <h4>Threat Detection</h4>
+                        <p>AI instantly identifies suspicious activities or intrusions.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="icon-circle"><i class="fa-solid fa-bell"></i></div>
+                        <h4>Emergency SOS</h4>
+                        <p>Instant alert broadcast to campus authorities.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="icon-circle">
+                            <i class="fa-solid fa-user-secret"></i>
+                        </div>
+                        <h4>Face Recognition <span class="badge">Future</span></h4>
+                        <p>Identify known offenders or restricted-access individuals.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="icon-circle"><i class="fa-solid fa-chart-line"></i></div>
+                        <h4>Predictive Analytics</h4>
+                        <p>Risk forecasting using historical behavior data.</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Dashboard Section -->
+        <section id="dashboard" class="section black">
+            <div class="container">
+                <h2 class="section-title">Live Mission Dashboard</h2>
+                <p class="section-desc">Command center for campus security operators.</p>
+
+                <div class="dashboard-wrapper">
+
+                    <!-- Status Indicators -->
+                    <div class="dashboard-header">
+                        <div class="status-card safe">
+                            <i class="fa-solid fa-check-circle"></i>
+                            <span>System Status: Optimal</span>
+                        </div>
+
+                        <div class="status-card warning">
+                            <i class="fa-solid fa-triangle-exclamation"></i>
+                            <span>Active Warnings: 2</span>
+                            <div class="blinking-dot"></div>
+                        </div>
+                    </div>
+
+                    <!-- Dashboard Grid -->
+                    <div class="dashboard-grid">
+
+                        <!-- Live Feed Placeholder -->
+                        <div class="cam-panel">
+                            <h3 class="panel-title"><i class="fa-solid fa-camera"></i> Live Camera Feeds</h3>
+
+                            <div class="cam-grid">
+
+                                <div class="cam-box" data-cam="Cam 01 - Main Gate">
+                                    <div class="cam-feed feed-safe"></div>
+                                    <span class="cam-label">Main Gate <span class="dot safe"></span></span>
+                                </div>
+
+                                <div class="cam-box" data-cam="Cam 02 - Library">
+                                    <div class="cam-feed feed-safe"></div>
+                                    <span class="cam-label">Library <span class="dot safe"></span></span>
+                                </div>
+
+                                <div class="cam-box alert-cam" data-cam="Cam 03 - Parking Lot B">
+                                    <div class="cam-feed feed-alert">
+                                        <div class="scan-line"></div>
+                                    </div>
+                                    <span class="cam-label text-danger">Parking Lot B
+                                        <span class="dot danger blink"></span>
+                                    </span>
+                                </div>
+
+                                <div class="cam-box" data-cam="Cam 04 - Dorms">
+                                    <div class="cam-feed feed-safe"></div>
+                                    <span class="cam-label">Dorms <span class="dot safe"></span></span>
+                                </div>
+
+                            </div>
+                        </div>
+
+                        <!-- Alert Logs -->
+                        <div class="alert-panel">
+                            <h3 class="panel-title"><i class="fa-solid fa-bolt"></i> Recent Event Logs</h3>
+                            <ul class="alert-list" id="alert-list">
+                                <li class="alert-item alert-critical">
+                                    <span class="time">14:02:15</span>
+                                    <span class="msg">Motion detected in restricted zone (Parking Lot B)</span>
+                                </li>
+
+                                <li class="alert-item alert-warning">
+                                    <span class="time">13:45:00</span>
+                                    <span class="msg">Unrecognized vehicle at Main Gate.</span>
+                                </li>
+
+                                <li class="alert-item alert-info">
+                                    <span class="time">13:10:22</span>
+                                    <span class="msg">System diagnostic completed successfully.</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="demo-action">
+                    <button class="btn btn-danger btn-lg pulse" onclick="triggerAlert()">
+                        <i class="fa-solid fa-tower-broadcast"></i> TRIGGER EMERGENCY ALERT
+                    </button>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- How It Works -->
+        <section id="how-it-works" class="section bg-darker">
+            <div class="container">
+                <h2 class="section-title">How It Works</h2>
+
+                <div class="timeline">
+
+                    <div class="timeline-step">
+                        <div class="step-number">1</div>
+                        <h4>Data Capture</h4>
+                        <p>Live streams from cameras are continuously analyzed.</p>
+                    </div>
+
+                    <div class="timeline-step">
+                        <div class="step-number">2</div>
+                        <h4>Analysis</h4>
+                        <p>AI agents recognize objects, detect anomalies, and analyze behavior.</p>
+                    </div>
+
+                    <div class="timeline-step">
+                        <div class="step-number">3</div>
+                        <h4>Threat Detection</h4>
+                        <p>Unauthorized entry, aggression, or suspicious objects are flagged.</p>
+                    </div>
+
+                    <div class="timeline-step">
+                        <div class="step-number">4</div>
+                        <h4>Response</h4>
+                        <p>Instant alerts sent to authorities and dashboard updates.</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Tech Stack -->
+        <section id="tech-stack" class="section">
+            <div class="container center-text">
+                <h2 class="section-title">Technology Stack</h2>
+
+                <div class="tech-labels">
+                    <span class="tech-badge">HTML5</span>
+                    <span class="tech-badge">CSS3</span>
+                    <span class="tech-badge">JavaScript</span>
+                    <span class="tech-badge">Python (Backend)</span>
+                    <span class="tech-badge">OpenCV / YOLO</span>
+                    <span class="tech-badge">Cloud APIs (Soon)</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <div class="container footer-content">
+                <div class="footer-brand">
+                    <h3>GuardAI</h3>
+                    <p>Hackathon Project: 2026 Innovation Challenge</p>
+                </div>
+
+                <div class="footer-team">
+                    <p>Built by <strong>Team Hackverse</strong></p>
+                    <p>Agentic AI for Campus Safety Monitoring</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 GuardAI. All Rights Reserved.</p>
+            </div>
+        </footer>
+
+        <!-- Alert Modal -->
+        <div id="alert-modal" class="modal">
+            <div class="modal-content">
+                <span class="close-btn" onclick="closeAlert()">&times;</span>
+
+                <div class="modal-icon">
+                    <i class="fa-solid fa-triangle-exclamation blink-fast"></i>
+                </div>
+
+                <h2>Emergency Alert Dispatched</h2>
+                <p>An SOS signal has been sent to campus security. AI agents are now on high alert.</p>
+
+                <button class="btn btn-outline-danger" onclick="closeAlert()">Acknowledge</button>
+            </div>
+        </div>
+
+        <script src="script.js"></script>
+
+    </body>
+
+    </html>
